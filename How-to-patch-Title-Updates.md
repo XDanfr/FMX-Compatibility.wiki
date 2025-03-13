@@ -20,7 +20,7 @@ This guide is for **educational purposes only** and intended for reverse enginee
 ---
 
 ## Prerequisites
-- An extracted Xbox 360 game (**disc backups only**; does not cover GOD/XBLA/XBLI formats).  
+- An extracted Xbox 360 game (**disc backups only**; does not cover GoD/XBLA/XBLI formats) in ISO format.  
 - Basic familiarity with Xbox 360 modding tools (e.g., XeXMenu, Aurora).  
 
 ---
