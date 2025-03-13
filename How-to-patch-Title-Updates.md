@@ -51,7 +51,9 @@ This guide is for **educational purposes only** and intended for reverse enginee
 2. **Grab Media ID** via XexTool GUI (`699E0227` for Halo 3).  
 3. **Download TU** from [Xbox Unity](http://xboxunity.net) or Xbox Live.  
 4. **Patch files**:  
-   - Rename `.dll_patch` → `.xexp`, `.dll` → `.xex`.  
+   - Rename files:
+     - `.dll_patch` → `.xexp`
+     - `.dll` → `.xex`.  
    - Use XexTool GUI to apply patches.  
 5. **BadUpdate Fix**: Use Xbox 360 Game Hack’s **Make Retail** option.  
 
