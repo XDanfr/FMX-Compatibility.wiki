@@ -10,7 +10,7 @@ This guide is for **educational purposes only** and intended for reverse enginee
 ## Table of Contents
 1. [Prerequisites](#prerequisites)  
 2. [Tools Required](#tools-required)  
-3. [General Workflow](#general-workflow)  
+3. [Simplified Steps](#simplified-steps)  
 4. [Example 1: Halo 3](#example-1-halo-3)  
 5. [Example 2: Black Ops 1](#example-2-black-ops-1)  
 6. [Final Steps](#final-steps)  
@@ -35,12 +35,12 @@ This guide is for **educational purposes only** and intended for reverse enginee
 
 ---
 
-## General Workflow
+## Simplified Steps
 1. **Extract the game** to a folder with no spaces/special characters.  
 2. **Identify the Media ID** using XexTool GUI.  
 3. **Download/extract the latest TU** (via Xbox Unity, Xbox Live, or hard drive extraction).  
 4. **Patch XEX/DLL files** using XexTool GUI.  
-5. **Ensure BadUpdate compatibility** (if applicable).  
+5. **Ensure BadUpdate compatibility** with this repo (if applicable).  
 6. **Replace original files** and test on the console.  
 
 ---
