@@ -1,5 +1,5 @@
 > [!CAUTION]
-> It is recommended that you use the other method instead for a few reasons. If you'd like to know more about why, check out issue [#7](https://github.com/XDanfr/FMX-Compatibility/issues/7).
+> It is recommended that you use the [other method](https://github.com/XDanfr/FMX-Compatibility/wiki/Recommended-method:-How-to-patch-Title-Updates) instead for a few reasons. If you'd like to know more about why, check out issue [#7](https://github.com/XDanfr/FMX-Compatibility/issues/7).
 
 This method is fairly simple, but has lower compatibility and often needs Title Updates (TUs) to be removed. For a visual tutorial, I recommend you follow this one by MrMario2011: https://www.youtube.com/watch?v=DB7EKfEYYP0
 
