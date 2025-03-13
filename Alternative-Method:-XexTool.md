@@ -1,3 +1,6 @@
+> [!CAUTION]
+> It is recommended that you use the other method instead for a few reasons. If you'd like to know more about why, check out issue [#7](https://github.com/XDanfr/FMX-Compatibility/issues/7).
+
 This method is fairly simple, but has lower compatibility and often needs Title Updates (TUs) to be removed. For a visual tutorial, I recommend you follow this one by MrMario2011: https://www.youtube.com/watch?v=DB7EKfEYYP0
 
 [![Video](https://img.youtube.com/vi/DB7EKfEYYP0/0.jpg)](https://www.youtube.com/watch?v=DB7EKfEYYP0)
@@ -25,10 +28,6 @@ This guide explains how to back up and play Xbox 360 games using the **Bad Updat
 ## ⚠️ Warnings
 - **Game Compatibility**: Some games may require additional patching or may not work.
 - **Title Updates**: Backups may conflict with existing title updates. Use Aurora to force base versions.
-- **Performance**: For a smoother experience, consider RGH/JTAG instead.
-
-> [!NOTE]
-> It is recommended that you use the other method instead for a few reasons. If you'd like to know more about why, check out issue [#7](https://github.com/XDanfr/FMX-Compatibility/issues/7).
 
 ---
 
