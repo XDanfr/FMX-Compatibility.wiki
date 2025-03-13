@@ -42,7 +42,7 @@ This guide explains how to back up and play Xbox 360 games using the **Bad Updat
 
 ### **Disc-Based Games**
 1. Insert the game disc into the Xbox 360.
-2. Launch **XCX Menu** from the dashboard.
+2. Launch **XEXMenu** from the dashboard.
 3. Press **RB** to navigate to your USB drive.
 4. Create a `Games` folder (if not exists).
 5. Create a subfolder for your game (e.g., `Tetris_TGM_Ace`).
