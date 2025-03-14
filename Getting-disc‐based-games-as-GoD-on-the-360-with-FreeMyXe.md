@@ -1,0 +1,4 @@
+# Getting disc-based games as GoD on the 360 with FreeMyXe
+- This guide wasn't made by me, but [thepwrtank18](https://gist.github.com/thepwrtank18)! Full credit goes to them, and thanks for letting me link it here :)
+
+Here's the link: https://gist.github.com/thepwrtank18/9c61a5ff3fd57e93d20106e067f41473
